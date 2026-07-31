@@ -1,3 +1,6 @@
 [submodule "pymavlink"]
 	path = pymavlink
 	url = https://github.com/ardupilot/pymavlink.git
+[submodule "message_definitions"]
+	path = message_definitions
+	url = git@github.com:Sam4uk/c_library_v1.git
